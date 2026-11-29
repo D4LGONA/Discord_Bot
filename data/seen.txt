@@ -3540,8 +3540,10 @@ jobkorea|50431985|클라이언트
 jobkorea|50432165|클라이언트
 jobkorea|50433789|기획
 jobkorea|50440590|서버
+jobkorea|50443145|아트
 jobkorea|50444116|아트
 jobkorea|50444441|아트
+jobkorea|50448512|클라이언트
 saramin|52842285|기획
 saramin|52842362|클라이언트
 saramin|52943965|아트
@@ -4215,3 +4217,4 @@ saramin|55685837|기획
 saramin|55685910|기획
 saramin|55691028|서버
 saramin|55694914|기획
+saramin|55698091|서버
