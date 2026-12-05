@@ -3010,6 +3010,9 @@ gamejob|287632|클라이언트
 gamejob|287635|아트
 gamejob|287636|클라이언트
 gamejob|287637|아트
+gamejob|287642|클라이언트
+gamejob|287644|아트
+gamejob|287645|아트
 jobkorea|49454486|모델링
 jobkorea|49454582|기획
 jobkorea|49454618|모델링
@@ -4359,6 +4362,7 @@ saramin|55733788|기획
 saramin|55734317|기획
 saramin|55740207|아트
 saramin|55741246|아트
+saramin|55743103|기획
 saramin|55753373|클라이언트
 saramin|55755565|기획
 saramin|55757533|서버
