@@ -3013,6 +3013,7 @@ gamejob|287637|아트
 gamejob|287642|클라이언트
 gamejob|287644|아트
 gamejob|287645|아트
+gamejob|287647|아트
 jobkorea|49454486|모델링
 jobkorea|49454582|기획
 jobkorea|49454618|모델링
