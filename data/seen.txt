@@ -2287,6 +2287,9 @@ gamejob|286000|아트
 gamejob|286000|클라이언트
 gamejob|286001|기획
 gamejob|286001|클라이언트
+gamejob|286004|기획
+gamejob|286004|아트
+gamejob|286004|클라이언트
 gamejob|286006|기획
 gamejob|286006|아트
 gamejob|286006|클라이언트
@@ -2562,6 +2565,8 @@ gamejob|286584|클라이언트
 gamejob|286585|기획
 gamejob|286590|기획
 gamejob|286591|클라이언트
+gamejob|286592|기획
+gamejob|286592|클라이언트
 gamejob|286596|서버
 gamejob|286596|클라이언트
 gamejob|286597|기획
@@ -3014,6 +3019,11 @@ gamejob|287642|클라이언트
 gamejob|287644|아트
 gamejob|287645|아트
 gamejob|287647|아트
+gamejob|287648|기획
+gamejob|287648|아트
+gamejob|287648|클라이언트
+gamejob|287649|아트
+gamejob|287651|기획
 jobkorea|49454486|모델링
 jobkorea|49454582|기획
 jobkorea|49454618|모델링
@@ -4361,6 +4371,7 @@ saramin|55721233|아트
 saramin|55733631|클라이언트
 saramin|55733788|기획
 saramin|55734317|기획
+saramin|55739830|기획
 saramin|55740207|아트
 saramin|55741246|아트
 saramin|55743103|기획
