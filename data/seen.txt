@@ -2568,6 +2568,7 @@ gamejob|286581|기획
 gamejob|286581|클라이언트
 gamejob|286584|클라이언트
 gamejob|286585|기획
+gamejob|286588|아트
 gamejob|286590|기획
 gamejob|286591|클라이언트
 gamejob|286592|기획
@@ -3070,6 +3071,8 @@ gamejob|287715|기획
 gamejob|287715|클라이언트
 gamejob|287721|클라이언트
 gamejob|287723|아트
+gamejob|287725|기획
+gamejob|287725|클라이언트
 gamejob|287728|기획
 gamejob|287728|클라이언트
 gamejob|287730|기획
@@ -3240,11 +3243,13 @@ gamejob|288014|아트
 gamejob|288015|아트
 gamejob|288016|클라이언트
 gamejob|288018|아트
+gamejob|288019|기획
 gamejob|288022|기획
 gamejob|288022|아트
 gamejob|288022|클라이언트
 gamejob|288032|아트
 gamejob|288032|클라이언트
+gamejob|288034|기획
 jobkorea|49454486|모델링
 jobkorea|49454582|기획
 jobkorea|49454618|모델링
