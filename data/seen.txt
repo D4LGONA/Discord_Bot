@@ -2409,6 +2409,7 @@ gamejob|286239|아트
 gamejob|286240|기획
 gamejob|286241|아트
 gamejob|286242|아트
+gamejob|286243|아트
 gamejob|286245|클라이언트
 gamejob|286255|아트
 gamejob|286261|클라이언트
@@ -3273,6 +3274,7 @@ gamejob|288076|아트
 gamejob|288079|기획
 gamejob|288079|아트
 gamejob|288079|클라이언트
+gamejob|288080|기획
 gamejob|288081|아트
 gamejob|288082|기획
 gamejob|288082|클라이언트
@@ -3314,6 +3316,24 @@ gamejob|288176|아트
 gamejob|288176|클라이언트
 gamejob|288178|기획
 gamejob|288178|클라이언트
+gamejob|288183|기획
+gamejob|288183|클라이언트
+gamejob|288185|클라이언트
+gamejob|288190|기획
+gamejob|288191|클라이언트
+gamejob|288196|기획
+gamejob|288199|기획
+gamejob|288199|클라이언트
+gamejob|288204|기획
+gamejob|288207|클라이언트
+gamejob|288209|기획
+gamejob|288213|클라이언트
+gamejob|288225|아트
+gamejob|288226|기획
+gamejob|288226|클라이언트
+gamejob|288227|클라이언트
+gamejob|288231|아트
+gamejob|288236|기획
 jobkorea|49454486|모델링
 jobkorea|49454582|기획
 jobkorea|49454618|모델링
@@ -4036,6 +4056,9 @@ jobkorea|50588489|아트
 jobkorea|50590435|클라이언트
 jobkorea|50594220|아트
 jobkorea|50597315|아트
+jobkorea|50601872|클라이언트
+jobkorea|50602828|아트
+jobkorea|50604882|기획
 saramin|52842285|기획
 saramin|52842362|클라이언트
 saramin|52943965|아트
@@ -4794,3 +4817,5 @@ saramin|55932178|기획
 saramin|55932198|기획
 saramin|55932205|아트
 saramin|55935420|아트
+saramin|55937479|아트
+saramin|55941167|기획
